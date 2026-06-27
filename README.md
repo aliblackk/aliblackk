@@ -7,7 +7,7 @@ I work with **Data Science, Machine Learning and NLP** applications
 
 ## 🚀 About Me
 - 🎓 **BSc in Big Data Analysis 25'**, Astana IT University   
-- 🔭 Currently working as: **Lead IT Specialist @ Bank CenterCredit**  
+- 🔭 Currently working as: **IT support(Lead IT specialist) @bcc.kz | Aspiring ML engineer**  
 - 👯 Open to collaborate on: **ML, NLP projects and DS research**  
 - 📫 Contact me: **alibek.musabek@gmail.com**  
 
