@@ -6,8 +6,8 @@ I work with **Data Science, Machine Learning and NLP** applications
 ---
 
 ## 🚀 About Me
-- 🎓 **BSc in Big Data Analysis 25'**, Astana IT University   
-- 🔭 Currently working as: **IT support(Lead IT specialist) @bcc.kz**  
+- 🎓 **BSc in Big Data Analysis 25'**, Astana IT University
+- 🎓 **MSc in Data Science 28'**, KBTU
 - 👯 Open to collaborate on: **ML, NLP projects and DS research**  
 - 📫 Contact me: **alibek.musabek@gmail.com**  
 
