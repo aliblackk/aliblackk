@@ -24,7 +24,5 @@ I work with **Data Science, Machine Learning and NLP** applications
 
 ---
 
-## 🌐 Connect With Me
-- **LinkedIn:** *https://www.linkedin.com/in/aliblackqq/*  
 
 ---
